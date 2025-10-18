@@ -1,0 +1,2 @@
+<img width="952" height="651" alt="image" src="https://github.com/user-attachments/assets/40446f64-3ee5-4e5f-9ded-c35ff6c5c94c" />
+The second recipe page, might add more recipes in the future but seems enough for now :>
